@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="th" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mahawit Studio - โอกาสทองมาถึงแล้ว!</title>
+<!-- ไอคอนบนแท็บเบราว์เซอร์ (Favicon) -->
+<link rel="icon" type="image/png" href="ดีไซน์ที่ยังไม่ได้ตั้งชื่อ (1).png">
+    <!-- นำเข้า Tailwind CSS v4 -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- นำเข้า Font 'Kanit' สไตล์ภาพยนตร์ทันสมัย -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- นำเข้า FontAwesome สำหรับไอคอนสายโปรดักชั่น -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Kanit', sans-serif;
+        }
+        .bg-maroon-dark {
+            background-color: #38020c;
+        }
+        .bg-maroon-gradient {
+            background: radial-gradient(circle at center, #660516 0%, #240006 100%);
+        }
+    </style>
+</head>
+<body class="bg-neutral-950 text-white antialiased relative">
+
+    <!-- 1. แถบเมนูบน (Navigation Bar) -->
+    <nav class="bg-neutral-950/90 backdrop-blur-md sticky top-0 z-40 border-b border-rose-950/40">
+        <div class="max-w-7xl mx-auto px-6 py-3 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <!-- ปรับขนาดโลโก้เมนูด้านบนให้ใหญ่ขึ้น (จาก h-12 เป็น h-16 md:h-20) -->
+                <img src="ดีไซน์ที่ยังไม่ได้ตั้งชื่อ (1).png" alt="Mahawit Studio Logo" class="h-16 md:h-20 w-auto object-contain">
+                <span class="text-xl font-bold tracking-wider text-white hidden sm:inline">MAHAWIT <span class="text-rose-600">STUDIO</span></span>
+            </div>
+            <div class="flex space-x-6 items-center font-medium text-neutral-300 text-sm md:text-base">
+                <a href="#workshop" class="hover:text-rose-500 transition">เวิร์กชอป</a>
+                <a href="#positions" class="hover:text-rose-500 transition font-medium">ตำแหน่งที่รับ</a>
+                <a href="#gallery" class="hover:text-rose-500 transition font-medium">เบื้องหลัง</a>
+                <a href="#join" class="bg-rose-700 hover:bg-rose-600 text-white font-semibold px-5 py-2 rounded-full transition shadow-md shadow-rose-900/40 border border-rose-500/20">สมัครร่วมทีม</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 2. ส่วนหัวสไตล์ภาพยนตร์ (Cinematic Hero Section) -->
+    <header class="relative py-28 md:py-40 overflow-hidden bg-maroon-gradient border-b border-rose-950/30">
+        <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-rose-500/10 via-transparent to-transparent pointer-events-none"></div>
+        
+        <div class="max-w-5xl mx-auto px-6 text-center relative z-10">
+            <div class="flex justify-center mb-6">
+                <!-- ปรับขนาดโลโก้ส่วนหัวให้ใหญ่ขึ้น (จาก h-28 เป็น h-36 md:h-40) -->
+                <img src="ดีไซน์ที่ยังไม่ได้ตั้งชื่อ (1).png" alt="Mahawit Studio" class="h-36 md:h-40 w-auto object-contain drop-shadow-[0_0_25px_rgba(225,29,72,0.3)]">
+            </div>
+
+            <span class="inline-block bg-rose-600/20 text-rose-400 border border-rose-500/40 text-xs md:text-sm px-5 py-2 rounded-full font-bold uppercase tracking-widest mb-6 animate-pulse">
+                🎬 โปรเจกต์ใหญ่มาแล้ว! ชวนคนมีไฟมาตั้งทีมล่ารางวัล
+            </span>
+            
+            <h1 class="text-4xl md:text-7xl font-extrabold tracking-tight text-white mb-6 leading-tight drop-shadow-md">
+                ประกวดหนังสั้น<span class="text-transparent bg-clip-text bg-gradient-to-r from-rose-500 via-amber-400 to-white">ระดับประเทศ</span>
+            </h1>
+
+            <div class="bg-white text-neutral-950 inline-block px-8 py-4 rounded-2xl my-4 shadow-2xl transform -rotate-1">
+                <p class="text-xs md:text-sm font-bold tracking-wider text-rose-700 uppercase">ชิงเงินรางวัลมูลค่ารวมกว่า</p>
+                <p class="text-3xl md:text-6xl font-black tracking-tight text-neutral-900">530,000 บาท</p>
+            </div>
+
+            <!-- ปรับแก้ฟอนต์ส่วนนี้ให้อ่านง่ายขึ้น ใหญ่ขึ้น สีสว่างขึ้น และระยะบรรทัดกว้างขึ้น -->
+            <p class="text-lg md:text-2xl text-white max-w-4xl mx-auto mt-8 leading-loose font-medium drop-shadow-sm">
+                ตอนนี้ Mahawit Studio กำลังเตรียมส่งผลงานเข้าประกวดในโครงการระดับประเทศ ซึ่งเป็นโอกาสดีมากที่เราจะได้ปล่อยของ โชว์ไอเดีย และสร้างสรรค์ผลงานระดับประเทศไปด้วยกัน!
+            </p>
+            <p class="text-base md:text-lg text-rose-300 max-w-2xl mx-auto mt-4 mb-10 leading-relaxed font-medium">
+                รอบนี้เราไม่ได้มาเล่น ๆ เราต้องการทีมงาน <strong>"ตัวจริง"</strong> ที่พร้อมลุย ยืดหยุ่น และรับผิดชอบหน้าที่ของตัวเอง เพื่อเป้าหมายเดียวกัน
+            </p>
+            
+            <div class="flex justify-center">
+                <a href="#join" class="bg-white hover:bg-neutral-100 text-rose-950 font-bold px-10 py-4 rounded-xl transition shadow-xl text-lg tracking-wide border-2 border-transparent hover:border-rose-600">
+                    สมัครเข้าทีมด่วน <i class="fa-solid fa-chevron-right ml-2 text-sm"></i>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 3. ส่วนวิทยากรและ Workshop -->
+    <section id="workshop" class="py-24 bg-neutral-900/60 relative">
+        <!-- เนื้อหาส่วนวิทยากร (คงเดิม) -->
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <span class="text-rose-500 font-bold tracking-widest uppercase text-sm">Exclusive Privilege</span>
+                <h2 class="text-3xl md:text-5xl font-extrabold text-white mt-2">พร้อมเข้าร่วม Work Shop ฟรี!</h2>
+                <p class="text-neutral-400 mt-3">เรียนรู้โดยตรงจากผู้กำกับภาพยนตร์และอินฟลูเอนเซอร์ชื่อดังระดับประเทศ</p>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-5 gap-4 md:gap-6">
+                <div class="bg-neutral-900 border border-neutral-800 p-5 rounded-2xl text-center shadow-lg hover:border-rose-900 transition">
+                    <div class="w-20 h-20 bg-rose-950/60 border border-rose-800 rounded-full mx-auto mb-4 flex items-center justify-center text-rose-400 text-2xl font-bold"><i class="fa-solid fa-user-tie"></i></div>
+                    <h4 class="font-bold text-white text-base">ดาร์ท ธนทร</h4>
+                    <p class="text-xs text-amber-400 font-medium mt-1">Tiktok: yes iam dart</p>
+                    <p class="text-[10px] text-neutral-400 mt-1">ผู้ติดตามกว่า 700k</p>
+                </div>
+                <div class="bg-neutral-900 border border-neutral-800 p-5 rounded-2xl text-center shadow-lg hover:border-rose-900 transition">
+                    <div class="w-20 h-20 bg-rose-950/60 border border-rose-800 rounded-full mx-auto mb-4 flex items-center justify-center text-rose-400 text-2xl font-bold"><i class="fa-solid fa-film"></i></div>
+                    <h4 class="font-bold text-white text-base">ไก่ ณฐพล</h4>
+                    <p class="text-xs text-rose-400 font-medium mt-1">ผู้กำกับภาพยนตร์</p>
+                    <p class="text-[10px] text-neutral-400 mt-1">เมย์ไหน...ไฟแรงเฟร่อ</p>
+                </div>
+                <div class="bg-neutral-900 border border-neutral-800 p-5 rounded-2xl text-center shadow-lg hover:border-rose-900 transition">
+                    <div class="w-20 h-20 bg-rose-950/60 border border-rose-800 rounded-full mx-auto mb-4 flex items-center justify-center text-rose-400 text-2xl font-bold"><i class="fa-solid fa-microphone"></i></div>
+                    <h4 class="font-bold text-white text-base">ครูทอม จักรกฤต</h4>
+                    <p class="text-xs text-amber-400 font-medium mt-1">ผู้ดำเนินรายการ</p>
+                    <p class="text-[10px] text-neutral-400 mt-1">ช่อง เทพลีลา</p>
+                </div>
+                <div class="bg-neutral-900 border border-neutral-800 p-5 rounded-2xl text-center shadow-lg hover:border-rose-900 transition">
+                    <div class="w-20 h-20 bg-rose-950/60 border border-rose-800 rounded-full mx-auto mb-4 flex items-center justify-center text-rose-400 text-2xl font-bold"><i class="fa-solid fa-clapperboard"></i></div>
+                    <h4 class="font-bold text-white text-base">ต้องเต ธิติ</h4>
+                    <p class="text-xs text-rose-400 font-medium mt-1">ผู้กำกับภาพยนตร์</p>
+                    <p class="text-[10px] text-neutral-400 mt-1">ไทบ้าน เดอะซีรีส์, สัปเหร่อ</p>
+                </div>
+                <div class="bg-neutral-900 border border-neutral-800 p-5 rounded-2xl text-center shadow-lg hover:border-rose-900 transition col-span-2 mx-auto w-1/2 md:w-full md:col-span-1">
+                    <div class="w-20 h-20 bg-rose-950/60 border border-rose-800 rounded-full mx-auto mb-4 flex items-center justify-center text-rose-400 text-2xl font-bold"><i class="fa-solid fa-video"></i></div>
+                    <h4 class="font-bold text-white text-base">เมษ ธราธร</h4>
+                    <p class="text-xs text-rose-400 font-medium mt-1">ผู้กำกับภาพยนตร์</p>
+                    <p class="text-[10px] text-neutral-400 mt-1">ไอฟาย..แต๊งกิ้ว..เลิฟยู้</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. ส่วนตำแหน่งและคุณสมบัติ -->
+    <section id="positions" class="py-24 max-w-7xl mx-auto px-6">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl md:text-5xl font-extrabold text-white mt-2">🎯 6 ตำแหน่งที่เปิดรับสมัคร</h2>
+            <p class="text-rose-400 font-medium mt-3">รับจำนวนจำกัด รีบสมัครด่วน!</p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+            
+            <!-- กรอบซ้าย: ตำแหน่ง -->
+            <div class="bg-neutral-900/60 p-8 rounded-3xl border border-neutral-800 h-full flex flex-col">
+                <div class="divide-y divide-neutral-800/80 flex-grow">
+                    <!-- 1. Creative -->
+                    <div class="py-5">
+                        <div class="flex justify-between items-start mb-2">
+                            <span class="font-semibold text-xl text-neutral-100"><i class="fa-solid fa-pen-nib text-rose-500 mr-2"></i>สายครีเอทีฟ / เขียนบท</span>
+                            <span class="bg-rose-950 text-rose-400 border border-rose-800 text-xs font-bold px-3 py-1 rounded-full whitespace-nowrap">3 คน</span>
+                        </div>
+                        <p class="text-sm text-neutral-400 pl-8 leading-relaxed"><strong class="text-neutral-300">หน้าที่:</strong> ร่วมคิดไอเดียสดใหม่ วางโครงเรื่อง เขียนบทให้สนุกและน่าติดตาม (ชอบดูหนัง ชอบคิดมุก มาทางนี้เลย)</p>
+                    </div>
+                    <!-- 2. Camera -->
+                    <div class="py-5">
+                        <div class="flex justify-between items-start mb-2">
+                            <span class="font-semibold text-xl text-neutral-100"><i class="fa-solid fa-camera text-rose-500 mr-2"></i>สายตากล้อง / โปรดักชัน</span>
+                            <span class="bg-rose-950 text-rose-400 border border-rose-800 text-xs font-bold px-3 py-1 rounded-full whitespace-nowrap">2 คน</span>
+                        </div>
+                        <p class="text-sm text-neutral-400 pl-8 leading-relaxed"><strong class="text-neutral-300">หน้าที่:</strong> ช่วยคุมมุมกล้อง ถ่ายภาพ ถ่ายวิดีโอ (ใช้กล้องใหญ่หรือมือถือก็ได้ ขอแค่มีมุมมองเก๋ ๆ และใจรัก)</p>
+                    </div>
+                    <!-- 3. Editor -->
+                    <div class="py-5">
+                        <div class="flex justify-between items-start mb-2">
+                            <span class="font-semibold text-xl text-neutral-100"><i class="fa-solid fa-scissors text-rose-500 mr-2"></i>สายตัดต่อ / Editor</span>
+                            <span class="bg-rose-950 text-rose-400 border border-rose-800 text-xs font-bold px-3 py-1 rounded-full whitespace-nowrap">2 คน</span>
+                        </div>
+                        <p class="text-sm text-neutral-400 pl-8 leading-relaxed"><strong class="text-neutral-300">หน้าที่:</strong> นำฟุตเทจมาตัดต่อเล่าเรื่อง ให้คลิปดูสวยงาม สไตล์ภาพยนตร์</p>
+                    </div>
+                    <!-- 4. Color Grading -->
+                    <div class="py-5">
+                        <div class="flex justify-between items-start mb-2">
+                            <span class="font-semibold text-xl text-neutral-100"><i class="fa-solid fa-palette text-rose-500 mr-2"></i>ทำสี / Color Grading</span>
+                            <span class="bg-rose-950 text-rose-400 border border-rose-800 text-xs font-bold px-3 py-1 rounded-full whitespace-nowrap">ต้องการด่วน</span>
+                        </div>
+                        <p class="text-sm text-neutral-400 pl-8 leading-relaxed"><strong class="text-neutral-300">หน้าที่:</strong> ทำสี แต่งสีฟุตเทจ ให้ได้มู้ดแอนด์โทนที่สวยงาม</p>
+                    </div>
+                    <!-- 5. Graphic Design -->
+                    <div class="py-5">
+                        <div class="flex justify-between items-start mb-2">
+                            <span class="font-semibold text-xl text-neutral-100"><i class="fa-solid fa-object-group text-blue-500 mr-2"></i>ฝ่ายทำกราฟิก / Graphic Design</span>
+                            <span class="bg-blue-950 text-blue-400 border border-blue-800 text-xs font-bold px-3 py-1 rounded-full whitespace-nowrap">2 คน</span>
+                        </div>
+                        <p class="text-sm text-neutral-400 pl-8 leading-relaxed"><strong class="text-neutral-300">หน้าที่:</strong> ออกแบบสื่อโปรโมต โปสเตอร์ แบนเนอร์ และกราฟิกประกอบผลงานให้มีความโดดเด่นน่าสนใจ</p>
+                    </div>
+                    <!-- 6. Cast -->
+                    <div class="py-5">
+                        <div class="flex justify-between items-start mb-2">
+                            <span class="font-semibold text-xl text-neutral-100"><i class="fa-solid fa-masks-theater text-amber-500 mr-2"></i>สายนักแสดง / Cast</span>
+                            <span class="bg-amber-950 text-amber-400 border border-amber-800 text-xs font-bold px-3 py-1 rounded-full whitespace-nowrap">รับไม่จำกัด</span>
+                        </div>
+                        <p class="text-sm text-neutral-400 pl-8 leading-relaxed"><strong class="text-neutral-300">หน้าที่:</strong> กล้าแสดงออก มั่นใจหน้ากล้อง พร้อมถ่ายทอดบทบาทตามที่ทีมวางไว้</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- กรอบขวา: สิ่งที่ได้รับ / ไทม์ไลน์ / คุณสมบัติ -->
+            <div class="space-y-8 h-full flex flex-col">
+                <!-- ส่วนนี้คงเดิม -->
+                <!-- สิ่งที่คุณจะได้รับ -->
+                <div class="bg-neutral-900 border border-neutral-800 p-8 rounded-3xl relative overflow-hidden shadow-lg">
+                    <div class="absolute -right-4 -top-4 w-24 h-24 bg-rose-600/10 rounded-full blur-xl"></div>
+                    <h3 class="text-2xl font-bold text-white mb-6 flex items-center gap-3 relative z-10">
+                        <span class="w-2 h-7 bg-amber-500 block rounded-full"></span> ✨ สิ่งที่คุณจะได้รับ
+                    </h3>
+                    <ul class="space-y-4 text-neutral-200 relative z-10">
+                        <li class="flex items-start gap-4 bg-neutral-950/50 p-4 rounded-xl border border-neutral-800/50">
+                            <i class="fa-solid fa-briefcase text-amber-400 mt-1 text-xl"></i>
+                            <div>
+                                <strong class="block text-white">Experience</strong>
+                                <span class="text-sm text-neutral-400">ประสบการณ์การทำงานโปรดักชันจริง ๆ ตั้งแต่ศูนย์จนจบงาน</span>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-4 bg-neutral-950/50 p-4 rounded-xl border border-neutral-800/50">
+                            <i class="fa-solid fa-folder-open text-rose-400 mt-1 text-xl"></i>
+                            <div>
+                                <strong class="block text-white">Portfolio</strong>
+                                <span class="text-sm text-neutral-400">ผลงานวิดีโอระดับประกวดไว้ใส่พอร์ต</span>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-4 bg-neutral-950/50 p-4 rounded-xl border border-neutral-800/50">
+                            <i class="fa-solid fa-trophy text-yellow-400 mt-1 text-xl"></i>
+                            <div>
+                                <strong class="block text-white">Reward</strong>
+                                <span class="text-sm text-neutral-400">หากผลงานชนะการประกวด เราจัดฉลองกันแน่นอน</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Timeline & Qualifications -->
+                <div class="bg-maroon-dark p-8 rounded-3xl border border-rose-900/40 relative flex-grow">
+                    <h3 class="text-xl font-bold text-white mb-4 flex items-center gap-3">
+                        <span class="w-2 h-6 bg-white block rounded-full"></span> ⏳ Timeline 
+                    </h3>
+                    <div class="bg-black/20 p-4 rounded-xl border border-rose-950 mb-6">
+                        <div class="flex justify-between items-center mb-2">
+                            <span class="text-sm text-rose-200">เปิดรับสมัคร</span>
+                            <span class="font-bold text-white">วันนี้ - 17 ก.ค. 2569</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm text-rose-200">นัดสัมภาษณ์</span>
+                            <span class="font-bold text-white">18 ก.ค. 2569</span>
+                        </div>
+                    </div>
+                    
+                    <h3 class="text-xl font-bold text-white mb-4 flex items-center gap-3">
+                        <span class="w-2 h-6 bg-rose-400 block rounded-full"></span> คุณสมบัติ
+                    </h3>
+                    <ul class="space-y-2 text-sm text-neutral-300">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-rose-500"></i> เป็นนักเรียนโรงเรียนมหาชนะชัยวิทยาคม</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-rose-500"></i> มีความรับผิดชอบ และตรงต่อเวลา</li>
+                    </ul>
+                    
+                    <div class="mt-6 flex items-start gap-3 bg-white/10 p-4 rounded-xl border border-white/10">
+                        <i class="fa-solid fa-heart text-amber-400 mt-1 shrink-0"></i>
+                        <span class="text-xs text-neutral-200"><strong>ไม่มีประสบการณ์ไม่เป็นไร!</strong> ขอแค่พร้อมเปิดใจเรียนรู้สิ่งใหม่ๆ ชมรมเรามีรุ่นพี่คอยดูแลและสอนงานให้</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. ส่วนแกลเลอรีภาพเบื้องหลัง (Behind The Scenes) -->
+    <section id="gallery" class="py-24 bg-neutral-900/30 border-y border-neutral-900">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-12">
+                <span class="text-rose-500 font-bold tracking-widest uppercase text-sm">Behind The Scenes</span>
+                <h2 class="text-3xl md:text-5xl font-extrabold text-white mt-2 mb-4">ภาพบรรยากาศการทำงาน</h2>
+                <p class="text-neutral-400">มาร่วมเป็นส่วนหนึ่งของครอบครัวโปรดักชันที่เต็มไปด้วยความสนุกและแพชชั่น!</p>
+            </div>
+            
+            <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+                <div class="overflow-hidden rounded-xl border border-neutral-800 group shadow-lg">
+                    <img src="50825.jpg" alt="บรรยากาศเบื้องหลังการถ่ายทำ 1" class="w-full h-48 md:h-64 object-cover group-hover:scale-110 transition duration-500">
+                </div>
+                <div class="overflow-hidden rounded-xl border border-neutral-800 group shadow-lg">
+                    <img src="50826_0.jpg" alt="บรรยากาศเบื้องหลังการถ่ายทำ 2" class="w-full h-48 md:h-64 object-cover group-hover:scale-110 transition duration-500">
+                </div>
+                <div class="overflow-hidden rounded-xl border border-neutral-800 group shadow-lg">
+                    <img src="50827_0.jpg" alt="บรรยากาศเบื้องหลังการถ่ายทำ 3" class="w-full h-48 md:h-64 object-cover group-hover:scale-110 transition duration-500">
+                </div>
+                <div class="overflow-hidden rounded-xl border border-neutral-800 group shadow-lg">
+                    <img src="50828_0.jpg" alt="บรรยากาศเบื้องหลังการถ่ายทำ 4" class="w-full h-48 md:h-64 object-cover group-hover:scale-110 transition duration-500">
+                </div>
+                <div class="overflow-hidden rounded-xl border border-neutral-800 group shadow-lg">
+                    <img src="50829_0.jpg" alt="บรรยากาศเบื้องหลังการถ่ายทำ 5" class="w-full h-48 md:h-64 object-cover group-hover:scale-110 transition duration-500">
+                </div>
+                <div class="overflow-hidden rounded-xl border border-neutral-800 group shadow-lg">
+                    <img src="50830_0.jpg" alt="บรรยากาศเบื้องหลังการถ่ายทำ 6" class="w-full h-48 md:h-64 object-cover group-hover:scale-110 transition duration-500">
+                </div>
+                <div class="overflow-hidden rounded-xl border border-neutral-800 group shadow-lg">
+                    <img src="50831_0.jpg" alt="บรรยากาศเบื้องหลังการถ่ายทำ 7" class="w-full h-48 md:h-64 object-cover group-hover:scale-110 transition duration-500">
+                </div>
+                <div class="overflow-hidden rounded-xl border border-neutral-800 group shadow-lg">
+                    <img src="50832_0.jpg" alt="บรรยากาศเบื้องหลังการถ่ายทำ 8" class="w-full h-48 md:h-64 object-cover group-hover:scale-110 transition duration-500">
+                </div>
+                <div class="overflow-hidden rounded-xl border border-neutral-800 group shadow-lg">
+                    <img src="50833_0.jpg" alt="บรรยากาศเบื้องหลังการถ่ายทำ 9" class="w-full h-48 md:h-64 object-cover group-hover:scale-110 transition duration-500">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. ฟอร์มรับสมัครที่ฝังในตัวเว็บ -->
+    <section id="join" class="py-24 bg-neutral-900/40 relative">
+        <div class="max-w-4xl mx-auto px-6 relative z-10">
+            <div class="bg-neutral-900 border-2 border-rose-900/50 p-8 md:p-12 rounded-3xl shadow-[0_0_50px_rgba(225,29,72,0.1)] relative">
+                
+                <div class="text-center mb-8">
+                    <h2 class="text-3xl font-extrabold text-white">กรอกใบสมัครออนไลน์</h2>
+                    <p class="text-neutral-400 text-sm mt-2">โปรดเช็กความถูกต้องก่อนกดส่ง มาร่วมล่ารางวัลไปด้วยกัน!</p>
+                </div>
+                
+                <form name="submit-to-google-sheet" class="space-y-6">
+                    <div>
+                        <label class="block text-sm font-medium text-neutral-300 mb-2">ชื่อ - นามสกุล *</label>
+                        <input type="text" name="name" required class="w-full bg-neutral-950 border border-neutral-800 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-rose-600 transition" placeholder="ระบุชื่อจริง และนามสกุล">
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-sm font-medium text-neutral-300 mb-2">อีเมลติดต่อ *</label>
+                            <input type="email" name="email" required class="w-full bg-neutral-950 border border-neutral-800 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-rose-600 transition" placeholder="name@email.com">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-neutral-300 mb-2">เบอร์โทรศัพท์ / LINE ID *</label>
+                            <input type="text" name="contact" required class="w-full bg-neutral-950 border border-neutral-800 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-rose-600 transition" placeholder="08x-xxx-xxxx">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-medium text-neutral-300 mb-2">ตำแหน่งที่ต้องการสมัคร (อันดับ 1) *</label>
+                        <select name="department" required class="w-full bg-neutral-950 border border-slate-800 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-rose-600 transition">
+                            <option value="" disabled selected hidden>-- เลือกตำแหน่งที่คุณสนใจ --</option>
+                            <option value="Creative">สายครีเอทีฟ / เขียนบท</option>
+                            <option value="Camera">สายตากล้อง / โปรดักชัน</option>
+                            <option value="Editor">สายตัดต่อ / Editor</option>
+                            <option value="Color Grading">ทำสี / Color Grading</option>
+                            <!-- เพิ่มตัวเลือก ฝ่ายทำกราฟิก ลงในฟอร์ม -->
+                            <option value="Graphic Design">ฝ่ายทำกราฟิก / Graphic Design</option>
+                            <option value="Cast">สายนักแสดง / Cast</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-medium text-neutral-300 mb-2">ทำไมถึงอยากร่วมทีมกับเรา / แนะนำตัวสั้นๆ</label>
+                        <textarea name="reason" rows="3" class="w-full bg-neutral-950 border border-neutral-800 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-rose-600 transition" placeholder="บอกความตั้งใจ หรือผลงานที่เคยทำมา (ถ้ามี) ได้เลยครับ..."></textarea>
+                    </div>
+
+                    <button type="submit" id="submit-btn" class="w-full bg-rose-700 hover:bg-rose-600 text-white font-bold py-4 rounded-xl transition shadow-xl shadow-rose-950/50 cursor-pointer text-lg tracking-wider border border-rose-500/30">
+                        ส่งใบสมัครร่วมทีมเลย!
+                    </button>
+                </form>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. ส่วนท้ายเว็บ (Footer) -->
+    <footer class="bg-neutral-950 border-t border-neutral-900 py-10 px-6 text-center text-sm text-neutral-500">
+        <p class="mb-2">&copy; 2026 Mahawit Studio - มหาชนะชัยวิทยาคม. All rights reserved.</p>
+        <p class="text-xs text-neutral-600">Cinematic Platform Designed for Creative Students</p>
+    </footer>
+
+    <!-- ========================================== -->
+    <!-- Pop-up Modal บัญชี LINE กลุ่มหลังสมัครงานสำเร็จ -->
+    <!-- ========================================== -->
+    <div id="line-modal" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/80 backdrop-blur-md hidden opacity-0 transition-opacity duration-300">
+        <div class="bg-neutral-900 border-2 border-rose-800 max-w-md w-full p-6 rounded-3xl text-center shadow-2xl relative transform scale-95 transition-transform duration-300" id="modal-content">
+            
+            <div class="w-16 h-16 bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 rounded-full flex items-center justify-center text-3xl mx-auto mb-4">
+                <i class="fa-solid fa-circle-check"></i>
+            </div>
+            
+            <h3 class="text-2xl font-extrabold text-white mb-2">ส่งใบสมัครสำเร็จเรียบร้อย!</h3>
+            <p class="text-neutral-400 text-sm mb-6">กรุณาเข้ากลุ่มไลน์สตูดิโอ เพื่อติดตามประกาศรายชื่อและนัดหมายเวิร์กชอป</p>
+            
+            <div class="bg-white p-4 rounded-2xl inline-block mb-6 shadow-lg border-4 border-neutral-800">
+                <img src="50819.jpg" alt="LINE QR Code" class="w-48 h-48 mx-auto object-contain">
+            </div>
+            
+            <div class="space-y-3">
+                <a href="https://line.me/R/ti/g/nPJvh-JpK4" target="_blank" class="block w-full bg-[#06C755] hover:bg-[#05b34c] text-white font-bold py-3.5 rounded-xl transition shadow-lg text-center tracking-wide">
+                    <i class="fa-brands fa-line mr-2 text-xl align-middle"></i> กดตรงนี้เพื่อเข้ากลุ่ม LINE
+                </a>
+                <button onclick="closeLineModal()" class="w-full bg-neutral-800 hover:bg-neutral-700 text-neutral-400 hover:text-white font-medium py-2 rounded-xl transition text-sm">
+                    ปิดหน้าต่างนี้
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ส่วนระบบ Script บันทึกผลและคุมป็อปอัพ -->
+    <script>
+        const scriptURL = 'https://script.google.com/macros/s/AKfycbwvdD43uWkrGI8_8mmRTIqMor5CqmlMOJ1AgdwRy8kgDU0zdyGFlmTsMIWKNoSeVXcwdA/exec';
+        
+        const form = document.forms['submit-to-google-sheet'];
+        const btn = document.getElementById('submit-btn');
+        const modal = document.getElementById('line-modal');
+        const modalContent = document.getElementById('modal-content');
+
+        function openLineModal() {
+            modal.classList.remove('hidden');
+            setTimeout(() => {
+                modal.classList.remove('opacity-0');
+                modalContent.classList.remove('scale-95');
+                modalContent.classList.add('scale-100');
+            }, 10);
+        }
+
+        function closeLineModal() {
+            modal.classList.add('opacity-0');
+            modalContent.classList.remove('scale-100');
+            modalContent.classList.add('scale-95');
+            setTimeout(() => {
+                modal.classList.add('hidden');
+            }, 300);
+        }
+
+        form.addEventListener('submit', e => {
+            e.preventDefault();
+            btn.disabled = true;
+            btn.innerHTML = '<i class="fa-solid fa-spinner animate-spin"></i> กำลังส่งข้อมูล...';
+            btn.style.backgroundColor = '#404040';
+
+            fetch(scriptURL, { method: 'POST', body: new FormData(form)})
+                .then(response => {
+                    openLineModal();
+                    
+                    btn.disabled = false;
+                    btn.innerHTML = 'ส่งใบสมัครร่วมทีมเลย!';
+                    btn.style.backgroundColor = '#be123c';
+                    form.reset();
+                })
+                .catch(error => {
+                    alert('เกิดข้อผิดพลาดทางเทคนิคในการส่งข้อมูล กรุณาลองใหม่อีกครั้ง');
+                    btn.disabled = false;
+                    btn.innerHTML = 'ส่งใบสมัครร่วมทีมเลย!';
+                    btn.style.backgroundColor = '#be123c';
+                    console.error('Error!', error.message);
+                });
+        });
+    </script>
+    <!-- วางโค้ดนี้ไว้ก่อนแท็ก </body> -->
+<script defer src="/_vercel/insights/script.js"></script>    
+</body>
+</html>
